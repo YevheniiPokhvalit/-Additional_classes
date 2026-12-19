@@ -24,7 +24,7 @@ class Entity():
 
     def heal(self, amount):
         heal = int(amount)
-        self._hp =+ heal
+        self._hp += heal
 
         if self._hp > self._max_hp:
             print(f"Було відновлено: {self._hp} HP")
